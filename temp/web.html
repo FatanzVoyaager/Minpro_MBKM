@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Monitoring Gardu Induk</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>Monitoring Gardu Induk</h1>
+
+<div class="container">
+    <div class="panel">
+        <h3>GI Sawahan</h3>
+        <canvas id="chartA"></canvas>
+    </div>
+    <div class="panel">
+        <h3>GITET Krian</h3>
+        <canvas id="chartB"></canvas>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='chart.js') }}"></script>
+</body>
+</html>
